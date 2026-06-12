@@ -1,0 +1,31 @@
+{
+  "configuration": {
+    "epochs": 20,
+    "draws": 20,
+    "batteries": 1,
+    "seed": 7,
+    "prior_scale": 0.1,
+    "learning_rate": 0.01,
+    "output_name": "bayesian_capacity_prior01_smoke.json"
+  },
+  "batteries": [
+    {
+      "points": 48,
+      "train_points": 38,
+      "test_points": 10,
+      "initial_nll": 11.4894380569458,
+      "final_nll": 8.883871078491211,
+      "test_mae_ah": 0.42913421988487244,
+      "test_rmse_ah": 0.5327512621879578,
+      "test_95_coverage": 1.0,
+      "test_mean_interval_width_ah": 8.354925155639648,
+      "battery": 1
+    }
+  ],
+  "macro_mean": {
+    "test_mae_ah": 0.42913421988487244,
+    "test_rmse_ah": 0.5327512621879578,
+    "test_95_coverage": 1.0,
+    "test_mean_interval_width_ah": 8.354925155639648
+  }
+}

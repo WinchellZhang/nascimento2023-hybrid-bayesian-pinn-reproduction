@@ -1,0 +1,21 @@
+{
+  "configuration": {
+    "epochs": 10,
+    "sequences": 343,
+    "learning_rate": 0.001,
+    "seed": 11
+  },
+  "sequences": 343,
+  "valid_points": 189378,
+  "initial_masked_mse": 0.04893568158149719,
+  "final_masked_mse": 0.022890841588377953,
+  "q_max_range": [
+    13991.8837890625,
+    13993.6474609375
+  ],
+  "R_0_range": [
+    0.17028085887432098,
+    0.24369017779827118
+  ],
+  "trainable_variables": 8
+}

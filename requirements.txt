@@ -1,0 +1,6 @@
+numpy>=2.0
+scipy
+matplotlib
+tensorflow==2.21.0
+tensorflow-probability==0.25.0
+tf-keras

@@ -1,0 +1,29 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Nested upstream Git metadata
+external/NASA_Hybrid_Bayesian_PINN/.git*/
+
+# Downloaded papers, archives, and datasets
+*.pdf
+*.zip
+*.part
+data/raw/
+external/data/
+
+# Generated training data and model artifacts
+external/NASA_Hybrid_Bayesian_PINN/TF/training/
+external/NASA_Hybrid_Bayesian_PINN/TF/figures/
+*.h5
+*.keras
+*.pth
+*.pt
+*.npy
+*.npz
+*.log
+*.pid
+
+# Local audit-only output
+reports/audit_bayesian_smoke.json
